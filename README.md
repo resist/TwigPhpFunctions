@@ -22,13 +22,13 @@ In *config/services.yaml*:
 
 ```yaml
 parameters:
-	app.allowed_php_functions_in_templates: ['ceil', 'floor']
+    app.allowed_php_functions_in_templates: ['ceil', 'floor']
 	
 services:
-	resist\Twig\TwigPhpFunctions:
-			tags: ['twig.extension']
-			arguments:
-				$functions: '%app.allowed_php_functions_in_templates%'
+    resist\Twig\TwigPhpFunctions:
+        tags: ['twig.extension']
+        arguments:
+        $functions: '%app.allowed_php_functions_in_templates%'
 ```
 
 ### Without framework
