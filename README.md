@@ -23,7 +23,7 @@ In *config/services.yaml*:
 ```yaml
 parameters:
     app.allowed_php_functions_in_templates: ['ceil', 'floor']
-	
+
 services:
     resist\Twig\TwigPhpFunctions:
         tags: ['twig.extension']
