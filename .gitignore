@@ -1,8 +1,23 @@
-.git/
-.idea/
-vendor/
-composer.phar
+/.idea
+/.dev
+/.backup
+
+# Extensions
+*.dev
+*.backup
+*.bak
+
+# LLM files
+AGENTS.md
+AGENTS_NOTES.md
+CLAUDE.md
+
+# Lib
+/vendor
 composer.lock
+
+# bin
+composer.phar
 phpunit.phar
 .phpunit.cache
 .phpunit.result.cache
