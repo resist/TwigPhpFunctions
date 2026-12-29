@@ -1,6 +1,11 @@
 # Twig PHP Functions
 
-Small Twig extension that allows whitelisted built-in PHP functions in templates.
+<img src="https://structure.hu/img/resist.png" alt="" align="left" height="70">
+
+Small Twig extension that allows whitelisted built-in PHP functions in templates.  
+[resist.hu](https://resist.hu) | [Github](https://github.com/resist/TwigPhpFunctions)  
+
+---
 
 ## Installation
 
