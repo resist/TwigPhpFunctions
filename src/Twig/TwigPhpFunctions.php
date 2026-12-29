@@ -1,9 +1,9 @@
 <?php declare(strict_types=1);
 /**
- * TwigPhpFunctions: Small Twig extension that allows PHP functions in templates
+ * This file is part of the TwigPhpFunctions package.
  * https://github.com/resist/TwigPhpFunctions
  *
- * resist | https://resist.hu
+ * (c) 2006 resist | https://resist.hu
  */
 
 namespace resist\Twig;
@@ -11,6 +11,9 @@ namespace resist\Twig;
 use InvalidArgumentException;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFunction;
+use function function_exists;
+use function is_string;
+use function sprintf;
 
 /**
  * Twig extension for allowing built-in PHP functions in templates.
